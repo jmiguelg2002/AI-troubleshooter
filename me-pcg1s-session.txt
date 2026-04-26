@@ -1,0 +1,409 @@
+﻿[nguto69@jump058 ~]$ ssh  pcg_admin@2607:f160:a:7842:0000:0012:0000:0024
+IF YOU ARE NOT AN AUTHORIZED USER, PLEASE EXIT IMMEDIATELY
+
+This system processes sensitive personal data. The misuse of such data
+may generate considerable harm to the data subjects. Be reminded of the
+confidentiality obligations you have when accessing this kind of data
+and the disciplinary consequences of improper handling.
+
+Version: 1.1, Last Updated: 2020-11-10
+
+Password: 
+Welcome
+Last login time: Wed Apr 22 20:36:43 2026
+
+pcg_admin connected from 2607:f160:10:4047:d9fd:9208:4dcc:fbf0 using ssh on @rchltxekvzwcspgu-l-ec-conss-001
+pcg_admin@rchltxekvzwcspgu-l-ec-conss-001#gsa state
+states {
+    instance-id eric-pc-routing-engine-5776cdb646-4vf29:eric-pc-routing-engine
+    local-role Secondary
+    gsa-state STANDBY
+    peer-host gsa-status-spgu-consp-001.rchltx23.so.upf.5gc.vzimstest.com
+    peer-connected Yes
+    ready-to-switchover Yes
+    priority Low
+}
+states {
+    instance-id eric-pc-routing-engine-5776cdb646-ff2rk:eric-pc-routing-engine
+    local-role Primary
+    gsa-state STANDBY
+    peer-host gsa-status-spgu-consp-001.rchltx23.so.upf.5gc.vzimstest.com
+    peer-connected Yes
+    ready-to-switchover Yes
+    priority Low
+}
+pcg_admin@rchltxekvzwcspgu-l-ec-conss-001#show alarm
+UpSessionEstablishmentLatencyThresholdReached
+         active-severity        Warning
+         service-name           eric-pm-bulk-reporter
+         event-type             QualityOfServiceAlarm
+         expires                63
+         source                 /pcupe:user-plane/
+         specific-problem       UP Session Establishment Latency Threshold Reached
+         probable-cause         100549
+         major-type             193
+         minor-type             9373233
+         last-event-time        2026-04-23T16:16:00.000550 UTC
+         additional-text        The value of measurement type pfcp-session-establishment-latency in group up-session reaches its threshold
+pcg_admin@rchltxekvzwcspgu-l-ec-conss-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-conss-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-conss-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-conss-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-conss-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-conss-001#timestamp enable
+pcg_admin@rchltxekvzwcspgu-l-ec-conss-001#show user-plane sessions session imsi 311480878219036 | inc "imsi|msisdn|seid|bytes|apn|address" | nomore
+Thu Apr  23 16:19:44.284 UTC+00:00
+user-plane sessions session imsi 311480878219036
+  up-f-seid
+   ipv6-address 2607:f160:40:4704:0:23:0:707
+   seid         14645712138602021011
+  cp-f-seid
+   ipv6-address 2607:f160:40:4704:0:23:0:757
+   seid         2583724128
+   imsi   311480878219036
+   msisdn 16125540149
+  apn-dnn                     ims
+   ul-sent-bytes      0
+   dl-sent-bytes      0
+   ul-dropped-bytes   0
+   dl-dropped-bytes   0
+     ipv6-address 2607:f160:40:5702:0:23:0:709
+     ipv6-address 2607:f160:40:4704:0:23:0:757
+  up-f-seid
+   ipv6-address 2607:f160:40:4704:0:23:0:707
+   seid         14645712172961759381
+  cp-f-seid
+   ipv6-address 2607:f160:40:4704:0:23:0:754
+   seid         436209424
+   imsi   311480878219036
+   msisdn 16125540149
+  apn-dnn                     ims.mnc480.mcc311.gprs
+   ul-sent-bytes      0
+   dl-sent-bytes      0
+   ul-dropped-bytes   0
+   dl-dropped-bytes   0
+     ipv6-address 2607:f160:40:5702:0:23:0:71a
+    bytes   10000000
+  up-f-seid
+   ipv6-address 2607:f160:40:4704:0:23:0:707
+   seid         15442849307006337152
+  cp-f-seid
+   ipv6-address 2607:f160:40:4704:0:23:0:754
+   seid         436209425
+   imsi   311480878219036
+   msisdn 16125540149
+  apn-dnn                     vzwinternet.mnc480.mcc311.gprs
+   ul-sent-bytes      0
+   dl-sent-bytes      0
+   ul-dropped-bytes   0
+   dl-dropped-bytes   0
+     ipv6-address 2607:f160:10:b200::10
+     ipv6-address 2607:f160:10:70ec:ce:401:0:2
+    bytes   10000000
+pcg_admin@rchltxekvzwcspgu-l-ec-conss-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-conss-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-conss-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-conss-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-conss-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-conss-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-conss-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-conss-001#timestamp enable
+Thu Apr  23 16:34:46.510 UTC+00:00
+pcg_admin@rchltxekvzwcspgu-l-ec-conss-001#tracing itc show service user-plane
+Thu Apr  23 16:35:48.143 UTC+00:00
+results {
+    instance-id eric-pc-up-data-plane-777c7f8d84-4jnjw
+    status inactive
+    captured-packets 5746
+    filter 
+    snaplen 65535
+    buffer 100
+    capture-file itc/ITC_eric-pc-up-data-plane-777c7f8d84-4jnjw_20260420_145814.pcapng
+}
+results {
+    instance-id eric-pc-up-data-plane-777c7f8d84-gf9fq
+    status inactive
+    captured-packets 5565
+    filter 
+    snaplen 65535
+    buffer 100
+    capture-file itc/ITC_eric-pc-up-data-plane-777c7f8d84-gf9fq_20260420_145814.pcapng
+}
+results {
+    instance-id eric-pc-up-data-plane-777c7f8d84-kwjm5
+    status inactive
+    captured-packets 5435
+    filter 
+    snaplen 65535
+    buffer 100
+    capture-file itc/ITC_eric-pc-up-data-plane-777c7f8d84-kwjm5_20260420_145814.pcapng
+}
+results {
+    instance-id eric-pc-up-data-plane-777c7f8d84-p8r7j
+    status inactive
+    captured-packets 5280
+    filter 
+    snaplen 65535
+    buffer 100
+    capture-file itc/ITC_eric-pc-up-data-plane-777c7f8d84-p8r7j_20260420_145814.pcapng
+}
+pcg_admin@rchltxekvzwcspgu-l-ec-conss-001#tracing itc show service routing-engine
+Thu Apr  23 16:35:48.410 UTC+00:00
+results {
+    instance-id eric-pc-routing-engine-5776cdb646-4vf29:eric-pc-routing-engine
+    status inactive
+    captured-packets 6589
+    filter 
+    snaplen 65535
+    buffer 100
+    capture-file itc/ITC_eric-pc-routing-engine-5776cdb646-4vf29_20260409_181525.pcapng
+}
+results {
+    instance-id eric-pc-routing-engine-5776cdb646-ff2rk:eric-pc-routing-engine
+    status inactive
+    captured-packets 6537
+    filter 
+    snaplen 65535
+    buffer 100
+    capture-file itc/ITC_eric-pc-routing-engine-5776cdb646-ff2rk_20260409_181524.pcapng
+}
+pcg_admin@rchltxekvzwcspgu-l-ec-conss-001#! BG5 is active
+pcg_admin@rchltxekvzwcspgu-l-ec-conss-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-conss-001#client_loop: send disconnect: Broken pipe
+[nguto69@jump058 ~]$ ssh  pcg_admin@2607:f160:a:7842:0000:0012:0000:0024
+IF YOU ARE NOT AN AUTHORIZED USER, PLEASE EXIT IMMEDIATELY
+
+This system processes sensitive personal data. The misuse of such data
+may generate considerable harm to the data subjects. Be reminded of the
+confidentiality obligations you have when accessing this kind of data
+and the disciplinary consequences of improper handling.
+
+Version: 1.1, Last Updated: 2020-11-10
+
+Password: 
+Welcome
+Last login time: Thu Apr 23 16:24:50 2026
+
+pcg_admin connected from 2607:f160:10:4047:d9fd:9208:4dcc:fbf0 using ssh on @rchltxekvzwcspgu-l-ec-conss-001
+pcg_admin@rchltxekvzwcspgu-l-ec-conss-001#tracing itc start service user-plane
+results {
+    instance-id eric-pc-up-data-plane-777c7f8d84-kwjm5
+    result active
+}
+results {
+    instance-id eric-pc-up-data-plane-777c7f8d84-p8r7j
+    result active
+}
+results {
+    instance-id eric-pc-up-data-plane-777c7f8d84-4jnjw
+    result active
+}
+results {
+    instance-id eric-pc-up-data-plane-777c7f8d84-gf9fq
+    result active
+}
+pcg_admin@rchltxekvzwcspgu-l-ec-conss-001#tracing itc start service routing-engine
+results {
+    instance-id eric-pc-routing-engine-5776cdb646-4vf29:eric-pc-routing-engine
+    result active
+}
+results {
+    instance-id eric-pc-routing-engine-5776cdb646-ff2rk:eric-pc-routing-engine
+    result active
+}
+pcg_admin@rchltxekvzwcspgu-l-ec-conss-001#tracing itc show service user-plane
+results {
+    instance-id eric-pc-up-data-plane-777c7f8d84-4jnjw
+    status active
+    captured-packets 5684
+    filter 
+    snaplen 65535
+    buffer 100
+    capture-file 
+}
+results {
+    instance-id eric-pc-up-data-plane-777c7f8d84-gf9fq
+    status active
+    captured-packets 5687
+    filter 
+    snaplen 65535
+    buffer 100
+    capture-file 
+}
+results {
+    instance-id eric-pc-up-data-plane-777c7f8d84-kwjm5
+    status active
+    captured-packets 5686
+    filter 
+    snaplen 65535
+    buffer 100
+    capture-file 
+}
+results {
+    instance-id eric-pc-up-data-plane-777c7f8d84-p8r7j
+    status active
+    captured-packets 5675
+    filter 
+    snaplen 65535
+    buffer 100
+    capture-file 
+}
+pcg_admin@rchltxekvzwcspgu-l-ec-conss-001#tracing itc show service routing-engine
+results {
+    instance-id eric-pc-routing-engine-5776cdb646-4vf29:eric-pc-routing-engine
+    status active
+    captured-packets 450
+    filter 
+    snaplen 65535
+    buffer 100
+    capture-file itc/ITC_eric-pc-routing-engine-5776cdb646-4vf29_20260409_181525.pcapng
+}
+results {
+    instance-id eric-pc-routing-engine-5776cdb646-ff2rk:eric-pc-routing-engine
+    status active
+    captured-packets 442
+    filter 
+    snaplen 65535
+    buffer 100
+    capture-file itc/ITC_eric-pc-routing-engine-5776cdb646-ff2rk_20260409_181524.pcapng
+}
+pcg_admin@rchltxekvzwcspgu-l-ec-conss-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-conss-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-conss-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-conss-001#tracing itc stop service user-plane
+results {
+    instance-id eric-pc-up-data-plane-777c7f8d84-4jnjw
+    result uploading
+}
+results {
+    instance-id eric-pc-up-data-plane-777c7f8d84-gf9fq
+    result uploading
+}
+results {
+    instance-id eric-pc-up-data-plane-777c7f8d84-kwjm5
+    result uploading
+}
+results {
+    instance-id eric-pc-up-data-plane-777c7f8d84-p8r7j
+    result uploading
+}
+pcg_admin@rchltxekvzwcspgu-l-ec-conss-001#tracing itc stop service routing-engine
+results {
+    instance-id eric-pc-routing-engine-5776cdb646-ff2rk:eric-pc-routing-engine
+    result uploading
+}
+results {
+    instance-id eric-pc-routing-engine-5776cdb646-4vf29:eric-pc-routing-engine
+    result uploading
+}
+pcg_admin@rchltxekvzwcspgu-l-ec-conss-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-conss-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-conss-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-conss-001#client_loop: send disconnect: Broken pipe
+[nguto69@jump058 ~]$ ssh  pcg_admin@2607:f160:a:7842:0000:0012:0000:0024
+IF YOU ARE NOT AN AUTHORIZED USER, PLEASE EXIT IMMEDIATELY
+
+This system processes sensitive personal data. The misuse of such data
+may generate considerable harm to the data subjects. Be reminded of the
+confidentiality obligations you have when accessing this kind of data
+and the disciplinary consequences of improper handling.
+
+Version: 1.1, Last Updated: 2020-11-10
+
+Password: 
+Welcome
+Last login time: Thu Apr 23 16:56:12 2026
+
+pcg_admin connected from 2607:f160:10:4047:d9fd:9208:4dcc:fbf0 using ssh on @rchltxekvzwcspgu-l-ec-conss-001
+pcg_admin@rchltxekvzwcspgu-l-ec-conss-001#timestamp enable
+pcg_admin@rchltxekvzwcspgu-l-ec-conss-001#show alarm
+Thu Apr  23 17:01:38.963 UTC+00:00
+UpSessionEstablishmentLatencyThresholdReached
+         active-severity        Warning
+         service-name           eric-pm-bulk-reporter
+         event-type             QualityOfServiceAlarm
+         expires                67
+         source                 /pcupe:user-plane/
+         specific-problem       UP Session Establishment Latency Threshold Reached
+         probable-cause         100549
+         major-type             193
+         minor-type             9373233
+         last-event-time        2026-04-23T17:01:30.000205 UTC
+         additional-text        The value of measurement type pfcp-session-establishment-latency in group up-session reaches its threshold
+pcg_admin@rchltxekvzwcspgu-l-ec-conss-001#tracing itc start service user-plane
+Thu Apr  23 17:02:25.644 UTC+00:00
+results {
+    instance-id eric-pc-up-data-plane-777c7f8d84-4jnjw
+    result active
+}
+results {
+    instance-id eric-pc-up-data-plane-777c7f8d84-gf9fq
+    result active
+}
+results {
+    instance-id eric-pc-up-data-plane-777c7f8d84-kwjm5
+    result active
+}
+results {
+    instance-id eric-pc-up-data-plane-777c7f8d84-p8r7j
+    result active
+}
+pcg_admin@rchltxekvzwcspgu-l-ec-conss-001#tracing itc start service routing-engine
+Thu Apr  23 17:02:25.920 UTC+00:00
+results {
+    instance-id eric-pc-routing-engine-5776cdb646-4vf29:eric-pc-routing-engine
+    result active
+}
+results {
+    instance-id eric-pc-routing-engine-5776cdb646-ff2rk:eric-pc-routing-engine
+    result active
+}
+pcg_admin@rchltxekvzwcspgu-l-ec-conss-001#! Mansoor is failing bg5                
+pcg_admin@rchltxekvzwcspgu-l-ec-conss-001#tracing itc stop service user-plane
+Thu Apr  23 17:07:12.258 UTC+00:00
+results {
+    instance-id eric-pc-up-data-plane-777c7f8d84-4jnjw
+    result uploading
+}
+results {
+    instance-id eric-pc-up-data-plane-777c7f8d84-gf9fq
+    result uploading
+}
+results {
+    instance-id eric-pc-up-data-plane-777c7f8d84-kwjm5
+    result uploading
+}
+results {
+    instance-id eric-pc-up-data-plane-777c7f8d84-p8r7j
+    result uploading
+}
+pcg_admin@rchltxekvzwcspgu-l-ec-conss-001#tracing itc stop service routing-engine
+Thu Apr  23 17:07:13.669 UTC+00:00
+results {
+    instance-id eric-pc-routing-engine-5776cdb646-4vf29:eric-pc-routing-engine
+    result uploading
+}
+results {
+    instance-id eric-pc-routing-engine-5776cdb646-ff2rk:eric-pc-routing-engine
+    result uploading
+}
+pcg_admin@rchltxekvzwcspgu-l-ec-conss-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-conss-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-conss-001#show alarm
+Thu Apr  23 17:16:15.513 UTC+00:00
+UpSessionEstablishmentLatencyThresholdReached
+         active-severity        Warning
+         service-name           eric-pm-bulk-reporter
+         event-type             QualityOfServiceAlarm
+         expires                60
+         source                 /pcupe:user-plane/
+         specific-problem       UP Session Establishment Latency Threshold Reached
+         probable-cause         100549
+         major-type             193
+         minor-type             9373233
+         last-event-time        2026-04-23T17:16:00.000948 UTC
+         additional-text        The value of measurement type pfcp-session-establishment-latency in group up-session reaches its threshold
+pcg_admin@rchltxekvzwcspgu-l-ec-conss-001#! sometime after bg5 failure, bgp alarms cleared
+pcg_admin@rchltxekvzwcspgu-l-ec-conss-001#! roughly 5 minutes
+pcg_admin@rchltxekvzwcspgu-l-ec-conss-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-conss-001#

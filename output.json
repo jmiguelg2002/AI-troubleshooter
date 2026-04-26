@@ -1,0 +1,37 @@
+[
+  {
+    "timestamp": "2026-04-23T17:04:23Z",
+    "root_cause": "BG5 border gateway failure triggered by Mansoor caused loss of up:port_1 interfaces across all 4 data-plane pods and BGP neighbor 172.29.236.43 / 2607:f160:40:4fff:cd:28::43 / 2607:f160:40:5fff:cd:28::43 going down",
+    "impact": "All user-plane sessions dropped for both test IMSIs (311480174397852 and 311480878219036). Sessions across all 3 APNs (ims, ims.mnc480.mcc311.gprs, vzwinternet.mnc480.mcc311.gprs) were lost. 8 DataPlaneLink/LinkMember Down alarms and 2 RoutingBGPNeighborDown alarms raised on all data-plane pods and both routing-engine instances.",
+    "components": [
+      "BG5 border gateway",
+      "eric-pc-up-data-plane-6549c67567-5tr86",
+      "eric-pc-up-data-plane-6549c67567-bktp9",
+      "eric-pc-up-data-plane-6549c67567-j57zc",
+      "eric-pc-up-data-plane-6549c67567-x62z6",
+      "eric-pc-routing-engine-7cfd575576-zgmjp",
+      "eric-pc-routing-engine-7cfd575576-hsjtm"
+    ],
+    "recovery_time": "~11 minutes (alarms raised ~17:04:23, all alarms cleared by ~17:15:42)"
+  },
+  {
+    "timestamp": "2026-04-23T17:09:29Z",
+    "root_cause": "PDN session re-establishment delay after BG5 recovery. Both IMSIs show empty session tables at 17:09 despite alarms clearing, indicating UEs had not yet re-attached.",
+    "impact": "Subscriber data service outage extended beyond network recovery. IMSI 311480174397852 (MSISDN 19527976191) and IMSI 311480878219036 (MSISDN 16125540149) had no active PDU sessions on any APN at 17:09 UTC.",
+    "components": [
+      "SMF/CP-F (2607:f160:40:4704:0:23:0:754 and :757)",
+      "UE re-attach procedure"
+    ],
+    "recovery_time": "Unknown \u2014 sessions not yet restored at last check (17:09:34 UTC)"
+  },
+  {
+    "timestamp": "2026-04-23T16:19:11Z",
+    "root_cause": "SSH session instability \u2014 client_loop: send disconnect: Broken pipe between jump host and PCG CLI, requiring reconnection",
+    "impact": "Brief loss of management-plane visibility during troubleshooting session. No data-plane impact.",
+    "components": [
+      "SSH management session",
+      "jump058"
+    ],
+    "recovery_time": "<1 minute (reconnected at 16:26:04 UTC)"
+  }
+]

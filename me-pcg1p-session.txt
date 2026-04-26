@@ -1,0 +1,975 @@
+﻿[nguto69@jump058 ~]$ ssh pcg_admin@2607:f160:40:3880:0000:0023:0000:0700
+IF YOU ARE NOT AN AUTHORIZED USER, PLEASE EXIT IMMEDIATELY
+
+This system processes sensitive personal data. The misuse of such data
+may generate considerable harm to the data subjects. Be reminded of the
+confidentiality obligations you have when accessing this kind of data
+and the disciplinary consequences of improper handling.
+
+Version: 1.1, Last Updated: 2020-11-10
+
+Password: 
+Welcome
+Last login time: Thu Apr 23 15:51:06 2026
+
+pcg_admin connected from 2607:f160:10:4047:d9fd:9208:4dcc:fbf0 using ssh on @rchltxekvzwcspgu-l-ec-consp-001
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#gsa state
+states {
+    instance-id eric-pc-routing-engine-7cfd575576-hsjtm:eric-pc-routing-engine
+    local-role Secondary
+    gsa-state ACTIVE (WITH PEER)
+    peer-host gsa-status-spgu-conss-001.rchltx12.so.upf.5gc.vzimstest.com
+    peer-connected Yes
+    ready-to-switchover Yes
+    priority High
+}
+states {
+    instance-id eric-pc-routing-engine-7cfd575576-zgmjp:eric-pc-routing-engine
+    local-role Primary
+    gsa-state ACTIVE (WITH PEER)
+    peer-host gsa-status-spgu-conss-001.rchltx12.so.upf.5gc.vzimstest.com
+    peer-connected Yes
+    ready-to-switchover Yes
+    priority High
+}
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#show alarm
+
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#timestamp enable
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#show user-plane sessions session imsi 311480174397852 | inc "imsi|msisdn|seid|bytes|apn|address" | nomore
+Thu Apr  23 16:19:11.803 UTC+00:00
+user-plane sessions session imsi 311480174397852
+  up-f-seid
+   ipv6-address 2607:f160:40:4704:0:23:0:707
+   seid         14645712138602021012
+  cp-f-seid
+   ipv6-address 2607:f160:40:4704:0:23:0:757
+   seid         2471001888
+   imsi   311480174397852
+   msisdn 19527976191
+  apn-dnn                     ims
+   ul-sent-bytes      7245
+   dl-sent-bytes      6000
+   ul-dropped-bytes   0
+   dl-dropped-bytes   0
+     ipv6-address 2607:f160:40:5702:0:23:0:709
+     ipv6-address 2607:f160:40:4704:0:23:0:757
+  up-f-seid
+   ipv6-address 2607:f160:40:4704:0:23:0:707
+   seid         14645712172961759382
+  cp-f-seid
+   ipv6-address 2607:f160:40:4704:0:23:0:754
+   seid         323486864
+   imsi   311480174397852
+   msisdn 19527976191
+  apn-dnn                     ims.mnc480.mcc311.gprs
+   ul-sent-bytes      7245
+   dl-sent-bytes      6000
+   ul-dropped-bytes   0
+   dl-dropped-bytes   0
+     ipv6-address 2607:f160:40:5702:0:23:0:71a
+     ipv6-address 2607:f160:10:70ec:ce:401:0:2
+    bytes   10000000
+  up-f-seid
+   ipv6-address 2607:f160:40:4704:0:23:0:707
+   seid         3616396685531414656
+  cp-f-seid
+   ipv6-address 2607:f160:40:4704:0:23:0:754
+   seid         323486865
+   imsi   311480174397852
+   msisdn 19527976191
+  apn-dnn                     vzwinternet.mnc480.mcc311.gprs
+   ul-sent-bytes      155081
+   dl-sent-bytes      383109
+   ul-dropped-bytes   0
+   dl-dropped-bytes   0
+     ipv6-address 2607:f160:10:b200::10
+     ipv6-address 2607:f160:10:70ec:ce:401:0:2
+    bytes   10000000
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#show user-plane sessions session imsi 311480878219036 | inc "imsi|msisdn|seid|bytes|apn|address" | nomore
+Thu Apr  23 16:19:30.524 UTC+00:00
+user-plane sessions session imsi 311480878219036
+  up-f-seid
+   ipv6-address 2607:f160:40:4704:0:23:0:707
+   seid         14645712138602021011
+  cp-f-seid
+   ipv6-address 2607:f160:40:4704:0:23:0:757
+   seid         2583724128
+   imsi   311480878219036
+   msisdn 16125540149
+  apn-dnn                     ims
+   ul-sent-bytes      7248
+   dl-sent-bytes      6002
+   ul-dropped-bytes   0
+   dl-dropped-bytes   0
+     ipv6-address 2607:f160:40:5702:0:23:0:709
+     ipv6-address 2607:f160:40:4704:0:23:0:757
+  up-f-seid
+   ipv6-address 2607:f160:40:4704:0:23:0:707
+   seid         14645712172961759381
+  cp-f-seid
+   ipv6-address 2607:f160:40:4704:0:23:0:754
+   seid         436209424
+   imsi   311480878219036
+   msisdn 16125540149
+  apn-dnn                     ims.mnc480.mcc311.gprs
+   ul-sent-bytes      7248
+   dl-sent-bytes      6002
+   ul-dropped-bytes   0
+   dl-dropped-bytes   0
+     ipv6-address 2607:f160:40:5702:0:23:0:71a
+     ipv6-address 2607:f160:10:70ec:ce:401:0:2
+    bytes   10000000
+  up-f-seid
+   ipv6-address 2607:f160:40:4704:0:23:0:707
+   seid         15442849307006337152
+  cp-f-seid
+   ipv6-address 2607:f160:40:4704:0:23:0:754
+   seid         436209425
+   imsi   311480878219036
+   msisdn 16125540149
+  apn-dnn                     vzwinternet.mnc480.mcc311.gprs
+   ul-sent-bytes      204668
+   dl-sent-bytes      81030
+   ul-dropped-bytes   0
+   dl-dropped-bytes   0
+     ipv6-address 2607:f160:10:b200::10
+    bytes   10000000
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#client_loop: send disconnect: Broken pipe
+[nguto69@jump058 ~]$ ssh pcg_admin@2607:f160:40:3880:0000:0023:0000:0700
+IF YOU ARE NOT AN AUTHORIZED USER, PLEASE EXIT IMMEDIATELY
+
+This system processes sensitive personal data. The misuse of such data
+may generate considerable harm to the data subjects. Be reminded of the
+confidentiality obligations you have when accessing this kind of data
+and the disciplinary consequences of improper handling.
+
+Version: 1.1, Last Updated: 2020-11-10
+
+Password: 
+Welcome
+Last login time: Thu Apr 23 16:26:04 2026
+
+pcg_admin connected from 2607:f160:10:4047:d9fd:9208:4dcc:fbf0 using ssh on @rchltxekvzwcspgu-l-ec-consp-001
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#timestamp enable
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#show alarm
+Thu Apr  23 16:26:40.219 UTC+00:00
+
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#gsa state
+Thu Apr  23 16:26:43.282 UTC+00:00
+states {
+    instance-id eric-pc-routing-engine-7cfd575576-hsjtm:eric-pc-routing-engine
+    local-role Secondary
+    gsa-state ACTIVE (WITH PEER)
+    peer-host gsa-status-spgu-conss-001.rchltx12.so.upf.5gc.vzimstest.com
+    peer-connected Yes
+    ready-to-switchover Yes
+    priority High
+}
+states {
+    instance-id eric-pc-routing-engine-7cfd575576-zgmjp:eric-pc-routing-engine
+    local-role Primary
+    gsa-state ACTIVE (WITH PEER)
+    peer-host gsa-status-spgu-conss-001.rchltx12.so.upf.5gc.vzimstest.com
+    peer-connected Yes
+    ready-to-switchover Yes
+    priority High
+}
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#show user-plane sessions session imsi 311480174397852 | inc "imsi|msisdn|seid|bytes|apn|address" | nomore
+Thu Apr  23 16:26:47.818 UTC+00:00
+user-plane sessions session imsi 311480174397852
+  up-f-seid
+   ipv6-address 2607:f160:40:4704:0:23:0:707
+   seid         11481933434733985920
+  cp-f-seid
+   ipv6-address 2607:f160:40:4704:0:23:0:754
+   seid         323486897
+   imsi   311480174397852
+   msisdn 19527976191
+  apn-dnn                     vzwinternet.mnc480.mcc311.gprs
+   ul-sent-bytes      268137
+   dl-sent-bytes      351263
+   ul-dropped-bytes   0
+   dl-dropped-bytes   0
+     ipv6-address 2607:f160:10:b200::10
+     ipv6-address 2607:f160:10:70ec:ce:401:0:2
+    bytes   10000000
+  up-f-seid
+   ipv6-address 2607:f160:40:4704:0:23:0:707
+   seid         14645712138602021141
+  cp-f-seid
+   ipv6-address 2607:f160:40:4704:0:23:0:757
+   seid         2471001904
+   imsi   311480174397852
+   msisdn 19527976191
+  apn-dnn                     ims
+   ul-sent-bytes      7366
+   dl-sent-bytes      6159
+   ul-dropped-bytes   0
+   dl-dropped-bytes   0
+     ipv6-address 2607:f160:40:5702:0:23:0:709
+     ipv6-address 2607:f160:40:4704:0:23:0:757
+  up-f-seid
+   ipv6-address 2607:f160:40:4704:0:23:0:707
+   seid         14645712172961759385
+  cp-f-seid
+   ipv6-address 2607:f160:40:4704:0:23:0:754
+   seid         323486896
+   imsi   311480174397852
+   msisdn 19527976191
+  apn-dnn                     ims.mnc480.mcc311.gprs
+   ul-sent-bytes      7366
+   dl-sent-bytes      6159
+   ul-dropped-bytes   0
+   dl-dropped-bytes   0
+     ipv6-address 2607:f160:40:5702:0:23:0:71a
+     ipv6-address 2607:f160:10:70ec:ce:401:0:2
+    bytes   10000000
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#show user-plane sessions session imsi 311480878219036 | inc "imsi|msisdn|seid|bytes|apn|address" | nomore
+Thu Apr  23 16:27:04.893 UTC+00:00
+user-plane sessions session imsi 311480878219036
+  up-f-seid
+   ipv6-address 2607:f160:40:4704:0:23:0:707
+   seid         14645712138602021013
+  cp-f-seid
+   ipv6-address 2607:f160:40:4704:0:23:0:757
+   seid         2583724144
+   imsi   311480878219036
+   msisdn 16125540149
+  apn-dnn                     ims
+   ul-sent-bytes      7440
+   dl-sent-bytes      6219
+   ul-dropped-bytes   0
+   dl-dropped-bytes   0
+     ipv6-address 2607:f160:40:5702:0:23:0:709
+     ipv6-address 2607:f160:40:4704:0:23:0:757
+  up-f-seid
+   ipv6-address 2607:f160:40:4704:0:23:0:707
+   seid         14645712172961759506
+  cp-f-seid
+   ipv6-address 2607:f160:40:4704:0:23:0:754
+   seid         436209456
+   imsi   311480878219036
+   msisdn 16125540149
+  apn-dnn                     ims.mnc480.mcc311.gprs
+   ul-sent-bytes      7440
+   dl-sent-bytes      6219
+   ul-dropped-bytes   0
+   dl-dropped-bytes   0
+     ipv6-address 2607:f160:40:5702:0:23:0:71a
+    bytes   10000000
+  up-f-seid
+   ipv6-address 2607:f160:40:4704:0:23:0:707
+   seid         14837115157125005440
+  cp-f-seid
+   ipv6-address 2607:f160:40:4704:0:23:0:754
+   seid         436209457
+   imsi   311480878219036
+   msisdn 16125540149
+  apn-dnn                     vzwinternet.mnc480.mcc311.gprs
+   ul-sent-bytes      182982
+   dl-sent-bytes      126884
+   ul-dropped-bytes   0
+   dl-dropped-bytes   0
+     ipv6-address 2607:f160:10:b200::10
+    bytes   10000000
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#gsa state
+Thu Apr  23 16:33:22.175 UTC+00:00
+states {
+    instance-id eric-pc-routing-engine-7cfd575576-zgmjp:eric-pc-routing-engine
+    local-role Primary
+    gsa-state ACTIVE (WITH PEER)
+    peer-host gsa-status-spgu-conss-001.rchltx12.so.upf.5gc.vzimstest.com
+    peer-connected Yes
+    ready-to-switchover Yes
+    priority High
+}
+states {
+    instance-id eric-pc-routing-engine-7cfd575576-hsjtm:eric-pc-routing-engine
+    local-role Secondary
+    gsa-state ACTIVE (WITH PEER)
+    peer-host gsa-status-spgu-conss-001.rchltx12.so.upf.5gc.vzimstest.com
+    peer-connected Yes
+    ready-to-switchover Yes
+    priority High
+}
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#tracing itc show service user-plane
+Thu Apr  23 16:35:01.214 UTC+00:00
+results {
+    instance-id eric-pc-up-data-plane-6549c67567-5tr86
+    status inactive
+    captured-packets 8449
+    filter 
+    snaplen 65535
+    buffer 100
+    capture-file itc/ITC_eric-pc-up-data-plane-6549c67567-5tr86_20260423_050455.pcapng
+}
+results {
+    instance-id eric-pc-up-data-plane-6549c67567-bktp9
+    status inactive
+    captured-packets 8167
+    filter 
+    snaplen 65535
+    buffer 100
+    capture-file itc/ITC_eric-pc-up-data-plane-6549c67567-bktp9_20260423_050455.pcapng
+}
+results {
+    instance-id eric-pc-up-data-plane-6549c67567-j57zc
+    status inactive
+    captured-packets 8336
+    filter 
+    snaplen 65535
+    buffer 100
+    capture-file itc/ITC_eric-pc-up-data-plane-6549c67567-j57zc_20260423_050455.pcapng
+}
+results {
+    instance-id eric-pc-up-data-plane-6549c67567-x62z6
+    status inactive
+    captured-packets 8827
+    filter 
+    snaplen 65535
+    buffer 100
+    capture-file itc/ITC_eric-pc-up-data-plane-6549c67567-x62z6_20260423_050455.pcapng
+}
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#tracing itc show service routing-engine
+Thu Apr  23 16:35:01.452 UTC+00:00
+results {
+    instance-id eric-pc-routing-engine-7cfd575576-zgmjp:eric-pc-routing-engine
+    status inactive
+    captured-packets 0
+    filter 
+    snaplen 65535
+    buffer 100
+    capture-file 
+}
+results {
+    instance-id eric-pc-routing-engine-7cfd575576-hsjtm:eric-pc-routing-engine
+    status inactive
+    captured-packets 0
+    filter 
+    snaplen 65535
+    buffer 100
+    capture-file 
+}
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#! BG5 is active
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#timestamp enable
+Thu Apr  23 16:36:42.570 UTC+00:00
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#gsa state
+Thu Apr  23 16:42:36.655 UTC+00:00
+states {
+    instance-id eric-pc-routing-engine-7cfd575576-hsjtm:eric-pc-routing-engine
+    local-role Secondary
+    gsa-state ACTIVE (WITH PEER)
+    peer-host gsa-status-spgu-conss-001.rchltx12.so.upf.5gc.vzimstest.com
+    peer-connected Yes
+    ready-to-switchover Yes
+    priority High
+}
+states {
+    instance-id eric-pc-routing-engine-7cfd575576-zgmjp:eric-pc-routing-engine
+    local-role Primary
+    gsa-state ACTIVE (WITH PEER)
+    peer-host gsa-status-spgu-conss-001.rchltx12.so.upf.5gc.vzimstest.com
+    peer-connected Yes
+    ready-to-switchover Yes
+    priority High
+}
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#tracing itc start service user-plane
+Thu Apr  23 16:46:51.252 UTC+00:00
+results {
+    instance-id eric-pc-up-data-plane-6549c67567-5tr86
+    result active
+}
+results {
+    instance-id eric-pc-up-data-plane-6549c67567-bktp9
+    result active
+}
+results {
+    instance-id eric-pc-up-data-plane-6549c67567-j57zc
+    result active
+}
+results {
+    instance-id eric-pc-up-data-plane-6549c67567-x62z6
+    result active
+}
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#tracing itc start service routing-engine
+Thu Apr  23 16:46:51.518 UTC+00:00
+results {
+    instance-id eric-pc-routing-engine-7cfd575576-zgmjp:eric-pc-routing-engine
+    result active
+}
+results {
+    instance-id eric-pc-routing-engine-7cfd575576-hsjtm:eric-pc-routing-engine
+    result active
+}
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#tracing itc show service user-plane
+Thu Apr  23 16:47:36.390 UTC+00:00
+results {
+    instance-id eric-pc-up-data-plane-6549c67567-5tr86
+    status active
+    captured-packets 12352
+    filter 
+    snaplen 65535
+    buffer 100
+    capture-file 
+}
+results {
+    instance-id eric-pc-up-data-plane-6549c67567-bktp9
+    status active
+    captured-packets 8784
+    filter 
+    snaplen 65535
+    buffer 100
+    capture-file 
+}
+results {
+    instance-id eric-pc-up-data-plane-6549c67567-j57zc
+    status active
+    captured-packets 9726
+    filter 
+    snaplen 65535
+    buffer 100
+    capture-file 
+}
+results {
+    instance-id eric-pc-up-data-plane-6549c67567-x62z6
+    status active
+    captured-packets 15758
+    filter 
+    snaplen 65535
+    buffer 100
+    capture-file 
+}
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#tracing itc show service routing-engine
+Thu Apr  23 16:47:36.647 UTC+00:00
+results {
+    instance-id eric-pc-routing-engine-7cfd575576-hsjtm:eric-pc-routing-engine
+    status active
+    captured-packets 411
+    filter 
+    snaplen 65535
+    buffer 100
+    capture-file 
+}
+results {
+    instance-id eric-pc-routing-engine-7cfd575576-zgmjp:eric-pc-routing-engine
+    status active
+    captured-packets 408
+    filter 
+    snaplen 65535
+    buffer 100
+    capture-file 
+}
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#show user-plane sessions session imsi 311480174397852 | inc "imsi|msisdn|seid|bytes|apn|address" | nomore
+Thu Apr  23 16:49:07.645 UTC+00:00
+user-plane sessions session imsi 311480174397852
+  up-f-seid
+   ipv6-address 2607:f160:40:4704:0:23:0:707
+   seid         11671084619083546752
+  cp-f-seid
+   ipv6-address 2607:f160:40:4704:0:23:0:754
+   seid         323486993
+   imsi   311480174397852
+   msisdn 19527976191
+  apn-dnn                     vzwinternet.mnc480.mcc311.gprs
+   ul-sent-bytes      76389
+   dl-sent-bytes      299035
+   ul-dropped-bytes   0
+   dl-dropped-bytes   0
+     ipv6-address 2607:f160:10:b200::10
+     ipv6-address 2607:f160:10:70ec:ce:401:0:2
+    bytes   10000000
+  up-f-seid
+   ipv6-address 2607:f160:40:4704:0:23:0:707
+   seid         14645712138602021018
+  cp-f-seid
+   ipv6-address 2607:f160:40:4704:0:23:0:757
+   seid         2471001952
+   imsi   311480174397852
+   msisdn 19527976191
+  apn-dnn                     ims
+   ul-sent-bytes      97975
+   dl-sent-bytes      713537
+   ul-dropped-bytes   0
+   dl-dropped-bytes   0
+     ipv6-address 2607:f160:40:5702:0:23:0:709
+     ipv6-address 2607:f160:40:4704:0:23:0:757
+     ipv6-address 2607:f160:40:5702:0:23:0:709
+  up-f-seid
+   ipv6-address 2607:f160:40:4704:0:23:0:707
+   seid         14645712172961759519
+  cp-f-seid
+   ipv6-address 2607:f160:40:4704:0:23:0:754
+   seid         323486992
+   imsi   311480174397852
+   msisdn 19527976191
+  apn-dnn                     ims.mnc480.mcc311.gprs
+   ul-sent-bytes      101225
+   dl-sent-bytes      747390
+   ul-dropped-bytes   0
+   dl-dropped-bytes   0
+     ipv6-address 2607:f160:40:5702:0:23:0:71a
+     ipv6-address 2607:f160:10:70ec:ce:401:0:2
+     ipv6-address 2607:f160:40:5702:0:23:0:71a
+     ipv6-address 2607:f160:10:70ec:ce:401:0:2
+    bytes   10000000
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#show user-plane sessions session imsi 311480878219036 | inc "imsi|msisdn|seid|bytes|apn|address" | nomore
+Thu Apr  23 16:49:22.279 UTC+00:00
+user-plane sessions session imsi 311480878219036
+  up-f-seid
+   ipv6-address 2607:f160:40:4704:0:23:0:707
+   seid         14645712138602021153
+  cp-f-seid
+   ipv6-address 2607:f160:40:4704:0:23:0:757
+   seid         2583724224
+   imsi   311480878219036
+   msisdn 16125540149
+  apn-dnn                     ims
+   ul-sent-bytes      767073
+   dl-sent-bytes      101681
+   ul-dropped-bytes   0
+   dl-dropped-bytes   0
+     ipv6-address 2607:f160:40:5702:0:23:0:709
+     ipv6-address 2607:f160:40:4704:0:23:0:757
+     ipv6-address 2607:f160:40:5702:0:23:0:709
+  up-f-seid
+   ipv6-address 2607:f160:40:4704:0:23:0:707
+   seid         14645712172961759518
+  cp-f-seid
+   ipv6-address 2607:f160:40:4704:0:23:0:754
+   seid         436209616
+   imsi   311480878219036
+   msisdn 16125540149
+  apn-dnn                     ims.mnc480.mcc311.gprs
+   ul-sent-bytes      767073
+   dl-sent-bytes      101681
+   ul-dropped-bytes   0
+   dl-dropped-bytes   0
+     ipv6-address 2607:f160:40:5702:0:23:0:71a
+     ipv6-address 2607:f160:10:70ec:ce:401:0:2
+     ipv6-address 2607:f160:40:5702:0:23:0:71a
+     ipv6-address 2607:f160:10:70ec:ce:401:0:2
+    bytes   10000000
+  up-f-seid
+   ipv6-address 2607:f160:40:4704:0:23:0:707
+   seid         16044079857260298368
+  cp-f-seid
+   ipv6-address 2607:f160:40:4704:0:23:0:754
+   seid         436209617
+   imsi   311480878219036
+   msisdn 16125540149
+  apn-dnn                     vzwinternet.mnc480.mcc311.gprs
+   ul-sent-bytes      100083
+   dl-sent-bytes      28231
+   ul-dropped-bytes   0
+   dl-dropped-bytes   0
+     ipv6-address 2607:f160:10:b200::10
+     ipv6-address 2607:f160:10:70ec:ce:401:0:2
+    bytes   10000000
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#tracing itc stop service user-plane
+Thu Apr  23 16:55:35.931 UTC+00:00
+results {
+    instance-id eric-pc-up-data-plane-6549c67567-x62z6
+    result uploading
+}
+results {
+    instance-id eric-pc-up-data-plane-6549c67567-5tr86
+    result uploading
+}
+results {
+    instance-id eric-pc-up-data-plane-6549c67567-bktp9
+    result uploading
+}
+results {
+    instance-id eric-pc-up-data-plane-6549c67567-j57zc
+    result uploading
+}
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#tracing itc stop service routing-engine
+Thu Apr  23 16:55:36.199 UTC+00:00
+results {
+    instance-id eric-pc-routing-engine-7cfd575576-hsjtm:eric-pc-routing-engine
+    result uploading
+}
+results {
+    instance-id eric-pc-routing-engine-7cfd575576-zgmjp:eric-pc-routing-engine
+    result uploading
+}
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#show alarm
+Thu Apr  23 17:01:43.819 UTC+00:00
+
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#tracing itc start service user-plane
+Thu Apr  23 17:02:20.568 UTC+00:00
+results {
+    instance-id eric-pc-up-data-plane-6549c67567-5tr86
+    result active
+}
+results {
+    instance-id eric-pc-up-data-plane-6549c67567-bktp9
+    result active
+}
+results {
+    instance-id eric-pc-up-data-plane-6549c67567-j57zc
+    result active
+}
+results {
+    instance-id eric-pc-up-data-plane-6549c67567-x62z6
+    result active
+}
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#tracing itc start service routing-engine
+Thu Apr  23 17:02:20.800 UTC+00:00
+results {
+    instance-id eric-pc-routing-engine-7cfd575576-hsjtm:eric-pc-routing-engine
+    result active
+}
+results {
+    instance-id eric-pc-routing-engine-7cfd575576-zgmjp:eric-pc-routing-engine
+    result active
+}
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#show user-plane sessions session imsi 311480174397852 | inc "imsi|msisdn|seid|bytes|apn|address" | nomore
+Thu Apr  23 17:02:56.750 UTC+00:00
+user-plane sessions session imsi 311480174397852
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#show user-plane sessions session imsi 311480878219036 | inc "imsi|msisdn|seid|bytes|apn|address" | nomore
+Thu Apr  23 17:03:00.779 UTC+00:00
+user-plane sessions session imsi 311480878219036
+  up-f-seid
+   ipv6-address 2607:f160:40:4704:0:23:0:707
+   seid         14647963938415706240
+  cp-f-seid
+   ipv6-address 2607:f160:40:4704:0:23:0:757
+   seid         2583724240
+   imsi   311480878219036
+   msisdn 16125540149
+  apn-dnn                     ims
+   ul-sent-bytes      7272
+   dl-sent-bytes      6859
+   ul-dropped-bytes   0
+   dl-dropped-bytes   0
+     ipv6-address 2607:f160:40:5702:0:23:0:70a
+     ipv6-address 2607:f160:40:4704:0:23:0:757
+  up-f-seid
+   ipv6-address 2607:f160:40:4704:0:23:0:707
+   seid         14647963972775444608
+  cp-f-seid
+   ipv6-address 2607:f160:40:4704:0:23:0:754
+   seid         436209648
+   imsi   311480878219036
+   msisdn 16125540149
+  apn-dnn                     ims.mnc480.mcc311.gprs
+   ul-sent-bytes      7272
+   dl-sent-bytes      6859
+   ul-dropped-bytes   0
+   dl-dropped-bytes   0
+     ipv6-address 2607:f160:40:5702:0:23:0:71a
+     ipv6-address 2607:f160:10:70ec:ce:401:0:2
+    bytes   10000000
+  up-f-seid
+   ipv6-address 2607:f160:40:4704:0:23:0:707
+   seid         3015166135277453440
+  cp-f-seid
+   ipv6-address 2607:f160:40:4704:0:23:0:754
+   seid         436209649
+   imsi   311480878219036
+   msisdn 16125540149
+  apn-dnn                     vzwinternet.mnc480.mcc311.gprs
+   ul-sent-bytes      65220
+   dl-sent-bytes      56446
+   ul-dropped-bytes   0
+   dl-dropped-bytes   0
+     ipv6-address 2607:f160:10:b200::10
+     ipv6-address 2607:f160:10:70ec:ce:401:0:2
+    bytes   10000000
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#show user-plane sessions session imsi 311480174397852 | inc "imsi|msisdn|seid|bytes|apn|address" | nomore
+Thu Apr  23 17:03:30.410 UTC+00:00
+user-plane sessions session imsi 311480174397852
+  up-f-seid
+   ipv6-address 2607:f160:40:4704:0:23:0:707
+   seid         14647963938415706368
+  cp-f-seid
+   ipv6-address 2607:f160:40:4704:0:23:0:757
+   seid         2471001968
+   imsi   311480174397852
+   msisdn 19527976191
+  apn-dnn                     ims
+   ul-sent-bytes      22305
+   dl-sent-bytes      69656
+   ul-dropped-bytes   0
+   dl-dropped-bytes   0
+     ipv6-address 2607:f160:40:5702:0:23:0:70a
+     ipv6-address 2607:f160:40:4704:0:23:0:757
+     ipv6-address 2607:f160:40:5702:0:23:0:70a
+  up-f-seid
+   ipv6-address 2607:f160:40:4704:0:23:0:707
+   seid         14647963972775444609
+  cp-f-seid
+   ipv6-address 2607:f160:40:4704:0:23:0:754
+   seid         323487024
+   imsi   311480174397852
+   msisdn 19527976191
+  apn-dnn                     ims.mnc480.mcc311.gprs
+   ul-sent-bytes      22305
+   dl-sent-bytes      69656
+   ul-dropped-bytes   0
+   dl-dropped-bytes   0
+     ipv6-address 2607:f160:40:5702:0:23:0:71a
+     ipv6-address 2607:f160:10:70ec:ce:401:0:2
+     ipv6-address 2607:f160:40:5702:0:23:0:71a
+     ipv6-address 2607:f160:10:70ec:ce:401:0:2
+    bytes   10000000
+  up-f-seid
+   ipv6-address 2607:f160:40:4704:0:23:0:707
+   seid         9858385769066922112
+  cp-f-seid
+   ipv6-address 2607:f160:40:4704:0:23:0:754
+   seid         323487025
+   imsi   311480174397852
+   msisdn 19527976191
+  apn-dnn                     vzwinternet.mnc480.mcc311.gprs
+   ul-sent-bytes      109323
+   dl-sent-bytes      151697
+   ul-dropped-bytes   0
+   dl-dropped-bytes   0
+     ipv6-address 2607:f160:10:b200::10
+     ipv6-address 2607:f160:10:70ec:ce:401:0:2
+    bytes   10000000
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#! Mansoor is failing bg5
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#show alarm
+Thu Apr  23 17:05:09.208 UTC+00:00
+RoutingBGPNeighborDown
+         active-severity        Major
+         service-name           eric-pc-routing-engine
+         event-type             ProcessingErrorAlarm
+         expires                140
+         source                 eric-pc-routing-engine[id=eric-pc-routing-engine-7cfd575576-hsjtm]/system/software/processes/process[name=bgp]
+         specific-problem       Routing BGP Neighbor Down
+         probable-cause         305
+         major-type             193
+         minor-type             8783362
+         last-event-time        2026-04-23T17:04:58.504588 UTC
+         additional-text        BGP neighbor(s) down: [WSN-Ext] 172.29.236.43, [WSN] 172.29.236.43, [RAN] 2607:f160:40:4fff:cd:28::43, [WSN-Ext] 2607:f160:40:5fff:cd:28::43, [WSN] 2607:f160:40:5fff:cd:28::43, 5 in total
+
+RoutingBGPNeighborDown
+         active-severity        Major
+         service-name           eric-pc-routing-engine
+         event-type             ProcessingErrorAlarm
+         expires                129
+         source                 eric-pc-routing-engine[id=eric-pc-routing-engine-7cfd575576-zgmjp]/system/software/processes/process[name=bgp]
+         specific-problem       Routing BGP Neighbor Down
+         probable-cause         305
+         major-type             193
+         minor-type             8783362
+         last-event-time        2026-04-23T17:04:47.887628 UTC
+         additional-text        BGP neighbor(s) down: [WSN-Ext] 172.29.236.43, [WSN] 172.29.236.43, [RAN] 2607:f160:40:4fff:cd:28::43, [WSN-Ext] 2607:f160:40:5fff:cd:28::43, [WSN] 2607:f160:40:5fff:cd:28::43, 5 in total
+
+DataPlaneLinkMemberDown
+         active-severity        Major
+         service-name           eric-pc-up-data-plane
+         event-type             CommunicationsAlarm
+         expires                16
+         source                 /pcupe:user-plane/pod[name=eric-pc-up-data-plane-6549c67567-x62z6]/interfaces/interface[name='up:group1']
+         specific-problem       Data Plane Link Member Down
+         probable-cause         26
+         major-type             193
+         minor-type             9371649
+         last-event-time        2026-04-23T17:04:24.268845 UTC
+         additional-text        Redundancy or capacity is reduced for the up:group1 (type=activeBackupBonding) interface in the eric-pc-up-data-plane-6549c67567-x62z6 pod.
+
+DataPlaneLinkDown
+         active-severity        Major
+         service-name           eric-pc-up-data-plane
+         event-type             CommunicationsAlarm
+         expires                16
+         source                 /pcupe:user-plane/pod[name=eric-pc-up-data-plane-6549c67567-x62z6]/interfaces/interface[name='up:port_1']
+         specific-problem       Data Plane Link Down
+         probable-cause         26
+         major-type             193
+         minor-type             9371648
+         last-event-time        2026-04-23T17:04:24.268844 UTC
+         additional-text        The up:port_1 (type=ethernetCsmacd) interface is down in the eric-pc-up-data-plane-6549c67567-x62z6 pod, and the interface is in the member-if list of the up:group1 interface.
+
+DataPlaneLinkMemberDown
+         active-severity        Major
+         service-name           eric-pc-up-data-plane
+         event-type             CommunicationsAlarm
+         expires                16
+         source                 /pcupe:user-plane/pod[name=eric-pc-up-data-plane-6549c67567-bktp9]/interfaces/interface[name='up:group1']
+         specific-problem       Data Plane Link Member Down
+         probable-cause         26
+         major-type             193
+         minor-type             9371649
+         last-event-time        2026-04-23T17:04:24.263531 UTC
+         additional-text        Redundancy or capacity is reduced for the up:group1 (type=activeBackupBonding) interface in the eric-pc-up-data-plane-6549c67567-bktp9 pod.
+
+DataPlaneLinkDown
+         active-severity        Major
+         service-name           eric-pc-up-data-plane
+         event-type             CommunicationsAlarm
+         expires                16
+         source                 /pcupe:user-plane/pod[name=eric-pc-up-data-plane-6549c67567-bktp9]/interfaces/interface[name='up:port_1']
+         specific-problem       Data Plane Link Down
+         probable-cause         26
+         major-type             193
+         minor-type             9371648
+         last-event-time        2026-04-23T17:04:24.263530 UTC
+         additional-text        The up:port_1 (type=ethernetCsmacd) interface is down in the eric-pc-up-data-plane-6549c67567-bktp9 pod, and the interface is in the member-if list of the up:group1 interface.
+
+DataPlaneLinkMemberDown
+         active-severity        Major
+         service-name           eric-pc-up-data-plane
+         event-type             CommunicationsAlarm
+         expires                15
+         source                 /pcupe:user-plane/pod[name=eric-pc-up-data-plane-6549c67567-j57zc]/interfaces/interface[name='up:group1']
+         specific-problem       Data Plane Link Member Down
+         probable-cause         26
+         major-type             193
+         minor-type             9371649
+         last-event-time        2026-04-23T17:04:24.168477 UTC
+         additional-text        Redundancy or capacity is reduced for the up:group1 (type=activeBackupBonding) interface in the eric-pc-up-data-plane-6549c67567-j57zc pod.
+
+DataPlaneLinkDown
+         active-severity        Major
+         service-name           eric-pc-up-data-plane
+         event-type             CommunicationsAlarm
+         expires                15
+         source                 /pcupe:user-plane/pod[name=eric-pc-up-data-plane-6549c67567-j57zc]/interfaces/interface[name='up:port_1']
+         specific-problem       Data Plane Link Down
+         probable-cause         26
+         major-type             193
+         minor-type             9371648
+         last-event-time        2026-04-23T17:04:24.168476 UTC
+         additional-text        The up:port_1 (type=ethernetCsmacd) interface is down in the eric-pc-up-data-plane-6549c67567-j57zc pod, and the interface is in the member-if list of the up:group1 interface.
+
+DataPlaneLinkMemberDown
+         active-severity        Major
+         service-name           eric-pc-up-data-plane
+         event-type             CommunicationsAlarm
+         expires                15
+         source                 /pcupe:user-plane/pod[name=eric-pc-up-data-plane-6549c67567-5tr86]/interfaces/interface[name='up:group1']
+         specific-problem       Data Plane Link Member Down
+         probable-cause         26
+         major-type             193
+         minor-type             9371649
+         last-event-time        2026-04-23T17:04:23.257205 UTC
+         additional-text        Redundancy or capacity is reduced for the up:group1 (type=activeBackupBonding) interface in the eric-pc-up-data-plane-6549c67567-5tr86 pod.
+
+DataPlaneLinkDown
+         active-severity        Major
+         service-name           eric-pc-up-data-plane
+         event-type             CommunicationsAlarm
+         expires                15
+         source                 /pcupe:user-plane/pod[name=eric-pc-up-data-plane-6549c67567-5tr86]/interfaces/interface[name='up:port_1']
+         specific-problem       Data Plane Link Down
+         probable-cause         26
+         major-type             193
+         minor-type             9371648
+         last-event-time        2026-04-23T17:04:23.257203 UTC
+         additional-text        The up:port_1 (type=ethernetCsmacd) interface is down in the eric-pc-up-data-plane-6549c67567-5tr86 pod, and the interface is in the member-if list of the up:group1 interface.
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#gsa state
+Thu Apr  23 17:05:44.116 UTC+00:00
+states {
+    instance-id eric-pc-routing-engine-7cfd575576-zgmjp:eric-pc-routing-engine
+    local-role Primary
+    gsa-state ACTIVE (WITH PEER)
+    peer-host gsa-status-spgu-conss-001.rchltx12.so.upf.5gc.vzimstest.com
+    peer-connected Yes
+    ready-to-switchover Yes
+    priority High
+}
+states {
+    instance-id eric-pc-routing-engine-7cfd575576-hsjtm:eric-pc-routing-engine
+    local-role Secondary
+    gsa-state ACTIVE (WITH PEER)
+    peer-host gsa-status-spgu-conss-001.rchltx12.so.upf.5gc.vzimstest.com
+    peer-connected Yes
+    ready-to-switchover Yes
+    priority High
+}
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#tracing itc stop service user-plane
+Thu Apr  23 17:07:04.226 UTC+00:00
+results {
+    instance-id eric-pc-up-data-plane-6549c67567-5tr86
+    result uploading
+}
+results {
+    instance-id eric-pc-up-data-plane-6549c67567-bktp9
+    result uploading
+}
+results {
+    instance-id eric-pc-up-data-plane-6549c67567-j57zc
+    result uploading
+}
+results {
+    instance-id eric-pc-up-data-plane-6549c67567-x62z6
+    result uploading
+}
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#tracing itc stop service routing-engine
+Thu Apr  23 17:07:06.859 UTC+00:00
+results {
+    instance-id eric-pc-routing-engine-7cfd575576-hsjtm:eric-pc-routing-engine
+    result uploading
+}
+results {
+    instance-id eric-pc-routing-engine-7cfd575576-zgmjp:eric-pc-routing-engine
+    result uploading
+}
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#show user-plane sessions session imsi 311480878219036 | inc "imsi|msisdn|seid|bytes|apn|address" | nomore
+Thu Apr  23 17:09:29.845 UTC+00:00
+user-plane sessions session imsi 311480878219036
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#show user-plane sessions session imsi 311480174397852 | inc "imsi|msisdn|seid|bytes|apn|address" | nomore
+Thu Apr  23 17:09:34.320 UTC+00:00
+user-plane sessions session imsi 311480174397852
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#show alarm
+Thu Apr  23 17:15:42.860 UTC+00:00
+
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#! sometime after bg5 failure, bgp alarms cleared
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#! roughly 5 minutes
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#
+pcg_admin@rchltxekvzwcspgu-l-ec-consp-001#
