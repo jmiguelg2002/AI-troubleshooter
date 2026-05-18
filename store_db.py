@@ -49,9 +49,19 @@ CREATE TABLE IF NOT EXISTS failures (
 
 now = datetime.now(UTC).isoformat()
 inserted = 0
+skipped = 0
 for rec in data:
     ts, rc, impact, comp, rt = normalize(rec)
     if not rc:
+        continue
+    # Normalize timestamp to minute-level for dedup (LLM varies precision across runs)
+    ts_minute = ts[:16] if len(ts) >= 16 else ts
+    cur.execute(
+        "SELECT 1 FROM failures WHERE timestamp LIKE ? || '%'",
+        (ts_minute,),
+    )
+    if cur.fetchone():
+        skipped += 1
         continue
     cur.execute("""
     INSERT INTO failures (timestamp, root_cause, impact, components, recovery_time, ingested_at)
@@ -61,4 +71,4 @@ for rec in data:
 
 conn.commit()
 conn.close()
-print(f"✅ Stored {inserted} record(s) in {DB}")
+print(f"✅ Stored {inserted} record(s) in {DB}" + (f" ({skipped} duplicate(s) skipped)" if skipped else ""))

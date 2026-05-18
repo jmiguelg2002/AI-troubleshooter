@@ -1,41 +1,34 @@
-# AI-Troubleshooter
+# Agentic AI Troubleshooting Tool README
 
-Agentic AI pipeline for telecom log analysis using Kiro CLI. Correlates failures across PCG session logs and presents root cause analysis in a Streamlit dashboard.
+## Purpose
 
-## Pipeline
+It's an automated pipeline that uses an AI agent (Kiro CLI) to analyze telecom log files and pcap traces, extract root cause analysis (RCA) information, store it in a database, and
+display it on a dashboard.
 
-1. **run_kiro.sh** — Sends log file to `kiro-cli` for AI-driven failure analysis, outputs structured JSON
-2. **store_db.py** — Ingests the JSON results into a SQLite database
-3. **dashboard.py** — Streamlit dashboard to visualize root causes, impact, and recovery times
+## Pipeline Flow
 
-## Setup
+Log files → Kiro AI analysis → JSON extraction → SQLite storage → Streamlit dashboard
 
-```bash
-python3 -m venv venv
-source venv/bin/activate
-pip install -r requirements.txt
-```
 
-## Usage
+The main components:
 
-```bash
-# Single log file
-./pipeline.sh session-log.txt
+1. pipeline.sh — The orchestrator. Takes one or more log files as input, sets up a Python venv, backs up the
+database, then loops through each log file calling the analysis and storage steps. Finally launches the
+dashboard.
 
-# Multiple log files
-./pipeline.sh log1.txt log2.txt
-```
+2. run_kiro.sh — The AI analysis step. Feeds a log file to kiro-cli with a prompt instructing it to act as a
+telecom log analysis agent. It asks for structured JSON output with fields like timestamp, root_cause,
+impact, components, and recovery_time. Then it strips ANSI codes and extracts the JSON array from the raw
+output into output.json.
 
-The dashboard launches automatically at http://localhost:8501.
+3. store_db.py — Reads output.json, normalizes the fields, deduplicates by timestamp (minute-level), and
+inserts new records into a SQLite database (failures.db).
 
-## Output JSON Schema
+4. dashboard.py — A Streamlit web app that reads from failures.db and displays KPIs (total incidents, unique
+root causes, avg recovery time), filterable tables, and bar charts of top root causes, impact summaries,
+and recovery time distribution.
 
-```json
-{
-  "timestamp": "ISO 8601",
-  "root_cause": "description",
-  "impact": "what was affected",
-  "components": ["affected", "components"],
-  "recovery_time": "estimated duration"
-}
-```
+## In short
+
+It's a proof-of-concept for using an AI agent as an automated log troubleshooter — feed it raw telecom
+logs, get structured incident data out, and visualize trends.
