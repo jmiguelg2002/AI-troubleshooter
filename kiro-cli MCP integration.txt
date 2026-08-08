@@ -1,0 +1,21 @@
+  1. ~/.kiro/settings/mcp.json (created/modified)
+
+  This is the primary integration file. It contains the remote MCP server configuration:
+
+  {
+    "mcpServers": {
+      "EEA-KIRO-MCP": {
+        "url": "https://be.everyday-assistant.ericsson.net/mcp/EEA-KIRO-MCP",
+        "headers": {
+          "Authorization": "Bearer <JWT_TOKEN>"
+        }
+      }
+    }
+  }
+
+
+  1. ~/.kiro/settings/mcp.json — The MCP server endpoint URL + an OAuth Bearer token in the headers
+  2. OAuth authentication — On first connection, Kiro handles OAuth authentication (presents a URL in the terminal → you
+  authenticate in browser → tokens are cached locally)
+
+https://be.everyday-assistant.ericsson.net/oauth/authorize?response_type=code&client_id=Q_DEV_CLI_568d7e46-4c32-43fb-a960-b649fd6ac1c6&state=eYmuW3vTAzQs7RqRKI4t9g&code_challenge=r9KLYa2of79y1e2Evt_0Ygvtu2s7uUQTSST6KEKKERs&code_challenge_method=S256&redirect_uri=http%3A%2F%2F127.0.0.1%3A45813&resource=https%3A%2F%2Fbe.everyday-assistant.ericsson.net%2Fmcp%2FEEA-KIRO-MCP
